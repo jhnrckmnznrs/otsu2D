@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools >= 77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "otsu2D"
+version = "0.1.0"
+description = "Numba-accelerated local 2D Otsu thresholding for 3D images."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+authors = [
+  {name="John Rick Manzanares", email="jdolormanzanares@impan.pl"}
+]
+dependencies = [
+  "numpy",
+  "numba"
+]
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+tiff = ["tifffile", "matplotlib"]
+
+[project.scripts]
+otsu-2d = "otsu2D.runner:main"
+
+[project.urls]
+Homepage = "https://github.com/jhnrckmnznrs/otsu2D"
+Issues = "https://github.com/jhnrckmnznrs/otsu2D/issues"
